@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarApp.DAL", "RentACarApp.DAL\RentACarApp.DAL.csproj", "{D4C2A773-6B85-4CA8-83DF-E874A87095F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarApp.BLL", "RentACarApp.BLL\RentACarApp.BLL.csproj", "{3AAAABD0-4DA4-47BD-B4E6-47F25EA7BCD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACarApp.UI", "RentACarApp.UI\RentACarApp.UI.csproj", "{FD58BC7D-37FD-45CC-AF3B-1199456B01BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D4C2A773-6B85-4CA8-83DF-E874A87095F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4C2A773-6B85-4CA8-83DF-E874A87095F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4C2A773-6B85-4CA8-83DF-E874A87095F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4C2A773-6B85-4CA8-83DF-E874A87095F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AAAABD0-4DA4-47BD-B4E6-47F25EA7BCD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AAAABD0-4DA4-47BD-B4E6-47F25EA7BCD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AAAABD0-4DA4-47BD-B4E6-47F25EA7BCD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AAAABD0-4DA4-47BD-B4E6-47F25EA7BCD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD58BC7D-37FD-45CC-AF3B-1199456B01BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD58BC7D-37FD-45CC-AF3B-1199456B01BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD58BC7D-37FD-45CC-AF3B-1199456B01BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD58BC7D-37FD-45CC-AF3B-1199456B01BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B1857AAD-D2D9-49B1-A36C-AFC427E40003}
+	EndGlobalSection
+EndGlobal
